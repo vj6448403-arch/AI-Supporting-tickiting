@@ -3,7 +3,7 @@
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
 ![Agentforce](https://img.shields.io/badge/Agentforce-AI_Agent-6B4FBB?style=flat-square)
 
-> **Looking for the source code?** The complete Salesforce Service Cloud project (Apex triggers, SLA automation, batch escalation, tests, and sample data) lives in [**i-support-ticketing.zip**](https://github.com/vj6448403-arch/ai-support-ticketing.zip).
+> **Looking for the source code?** The complete Salesforce Service Cloud project (Apex triggers, SLA automation, batch escalation, tests, and sample data) lives in [**i-support-ticketing.zip**](https://github.com/vj6448403-arch/ai-support-ticketing).
 
 ## Overview
 
